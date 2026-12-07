@@ -172,6 +172,11 @@ li,
     gap: 1.1rem;
 }
 
+.media-panel img.circuit-image {
+    object-fit: contain;
+    background: #f4f7ff;
+}
+
 .media-panel img,
 .media-panel video,
 .gallery-panel img {
